@@ -1,0 +1,16 @@
+name: Something annoying
+description: A slow step, a confusing guide, a rule that gets in your way. One sentence is enough.
+title: "friction: "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What annoyed you?
+      description: You don't need a solution. No passwords or private messages, please. It also shows up in #friction on the Kero Lab Discord.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What would have been nicer?
+      placeholder: Only if you have an idea

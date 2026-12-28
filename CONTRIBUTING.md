@@ -30,7 +30,7 @@ These two run on your pull request too. `bun run test` also tests the components
 2. The typecheck and the unit tests run by themselves. **Details** at the bottom of the pull request shows why one failed.
 3. Ara decides, and merges it. A merge changes nothing on a site yet: Ara then makes a new version, and KeroHub and the others move to it.
 
-Something annoying about how this works? Open an issue, one sentence is fine.
+Something annoying about how this works? [Tell us](https://github.com/kero-lab/ui/issues/new?template=friction.yml), one sentence is fine.
 
 ## Adding a Component
 

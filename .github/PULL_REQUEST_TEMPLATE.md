@@ -1,12 +1,5 @@
-## What does this PR do?
+## What is different?
 
-<!-- Brief description -->
+<!-- In plain words. A picture helps if it looks different. -->
 
-## Related Issue
-
-<!-- e.g., "Fixes #12" -->
-
-## Checklist
-
-- [ ] Typecheck passes
-- [ ] Tested locally
+<!-- If it answers an issue: Fixes #12 -->
