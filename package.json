@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "description": "Shared React component library — Radix UI, Tailwind, hooks, admin toolbar",
   "scripts": {
-    "storybook": "node node_modules/.bin/storybook dev -p 6006",
-    "build-storybook": "node node_modules/.bin/storybook build",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
     "test": "vitest",
     "test:unit": "vitest --project unit",
     "test:storybook": "vitest --project storybook",
